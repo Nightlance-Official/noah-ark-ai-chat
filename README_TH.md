@@ -8,7 +8,7 @@
 
 รองรับทั้ง **Local AI (Ollama / LM Studio)** ใช้งานออฟไลน์เต็มรูปแบบ และเสียบ **Cloud API Key ของคุณเอง (Google Gemini, OpenRouter, NVIDIA NIM, Groq, DeepSeek, OpenAI, Mistral AI หรือเซิร์ฟเวอร์ OpenAI-Compatible อื่นๆ)** ครบจบในโปรแกรมเดียว
 
-- **ดาวน์โหลดเวอร์ชันล่าสุด (Windows 64-bit):** [ดาวน์โหลด `NoahArkAIChat_Setup_v1.0.0.exe`](https://github.com/Nightlance-Official/noah-ark-ai-chat/releases/latest)
+- **ดาวน์โหลดเวอร์ชันล่าสุด (Windows 64-bit):** [ดาวน์โหลด `NoahArkAIChat`](https://github.com/Nightlance-Official/noah-ark-ai-chat/releases/latest)
 - **เพจทางการ / ติดต่อสอบถาม:** [Nightlance Official (Facebook)](https://www.facebook.com/NightlanceOfficial)
 - **โปรแกรมคู่หูสายเขียนโค้ด:** [Noah Ark Code Studio](https://github.com/Nightlance-Official/noah-ark-code-studio)
 
