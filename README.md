@@ -47,7 +47,7 @@ Run **Local AI (Ollama / LM Studio / llama.cpp)** completely offline, or connect
 - Built-in checksum/format detection for **Thai & international formats**: Thai 13-digit National ID, US SSN, IBAN account numbers, Thai (`0x` / `+66`) and international phone numbers, email addresses, 15–16 digit credit cards (Visa / Mastercard / Amex), and common API keys/tokens (including AWS).
 
 ### 3. Desktop Productivity, Quick Overlay & Multi-Room UX
-- **Quick Overlay & Screen Snip (`v1.1.0`):** Summon a compact floating chat overlay or snip a screen region directly into your conversation without switching windows.
+- **Quick Overlay & Screen Snip :** Summon a compact floating chat overlay or snip a screen region directly into your conversation without switching windows.
 - **Concurrent Multi-Room Chat:** Run multiple Local and Cloud conversations simultaneously without blocking the UI, complete with branching conversation history (edit earlier prompts without losing previous branches) and `.md` / `.txt` export.
 - **Real-Time Hardware Monitor & System Tray:** Live RAM / GPU VRAM readout in the sidebar, one-click local model unload, optional minimize-to-tray, 2-tone completion sound alerts, and Windows taskbar flash.
 - **Live Bilingual UI (`English | ไทย`):** Switch interface language instantly in Settings without restarting.
@@ -60,7 +60,7 @@ All tool categories are opt-in and toggled independently per chat room:
 - **Room Files (4):** `search_room_files` (text/Regex/JSON/hash), `create_file`, `edit_room_file` (with interactive **Diff** preview), and `compare_room_files`.
 - **Local File & Media Utilities (9):** `inspect_folder` (read-only), `read_local_file`, `describe_media` (Vision AI), `listen_audio` (`<= 60s` Audio AI transcription/summary), `process_images` (non-destructive resize/rotate/flip), `scan_duplicate_files`, `clean_duplicate_files` (moves to Recycle Bin after confirmation), and `preview_media_rename` / `apply_media_rename` (rule-based or Vision AI batch rename with mandatory preview).
 - **Past Chats (1):** `search_past_chats` across non-archived local rooms.
-- **MCP Client (`stdio`, `v1.1.0`):** Connect external local Model Context Protocol (`stdio`) tool servers under the same confirmation and anti-burn guardrails.
+- **MCP Client (`stdio`):** Connect external local Model Context Protocol (`stdio`) tool servers under the same confirmation and anti-burn guardrails.
 
 ### 5. Zero-Trust Security & Anti-Burn Engine
 - **Two Cloud Confirmation Policies:** `Standard` (practical UX with *"Allow Rest of This Turn"* for safe web steps) and `Strict` (explicit confirmation displaying tool name, file path, and parameters before any external/sensitive action).
@@ -76,7 +76,7 @@ All tool categories are opt-in and toggled independently per chat room:
 
 ## Installation & Updating
 
-1. Download **`NoahArkAIChat_Setup_v1.1.0.exe`** from the [Releases page](https://github.com/Nightlance-Official/noah-ark-ai-chat/releases/latest).
+1. Download **`NoahArkAIChat_Setup.exe`** from the [Releases page](https://github.com/Nightlance-Official/noah-ark-ai-chat/releases/latest).
 2. Run the installer and follow the setup wizard (no separate Python installation required).
    > **Note on Windows SmartScreen:** Because this is an independent desktop release without a paid EV code-signing certificate, Windows may display a blue *"Windows protected your PC"* prompt on first run. Click **More info** -> **Run anyway** to proceed.
 3. On first launch, select **Local Ollama** or enter your **Cloud API Key** in **Settings**.
