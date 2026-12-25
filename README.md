@@ -17,7 +17,6 @@ Run **Local AI (Ollama / LM Studio / llama.cpp)** completely offline, or connect
 
 ## Screenshots
 
-<!-- Replace the <img> tags below when updated v1.1.0 screenshots are ready -->
 <img width="2880" height="1704" alt="Noah Ark AI Chat workspace" src="https://github.com/user-attachments/assets/a0a2721a-2de4-492c-af45-8b5c91ded122" />
 
 <img width="2880" height="1704" alt="Noah Ark AI Chat tools and settings" src="https://github.com/user-attachments/assets/020f4e91-6fd3-45b2-aa55-1ad6fbc01470" />
