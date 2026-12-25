@@ -8,7 +8,7 @@
 
 Run **Local AI (Ollama / LM Studio / llama.cpp)** completely offline, or connect your own **Cloud API keys (Google Gemini, OpenRouter, NVIDIA NIM, Groq, DeepSeek, OpenAI, Mistral AI, and custom OpenAI-compatible servers)** in one unified native desktop interface.
 
-- **Latest Release (Windows 64-bit):** [Download `NoahArkAIChat` (v1.1.0)](https://github.com/Nightlance-Official/noah-ark-ai-chat/releases/latest)
+- **Latest Release (Windows 64-bit):** [Download `NoahArkAIChat`](https://github.com/Nightlance-Official/noah-ark-ai-chat/releases/latest)
 - **Official Website:** [nightlance.pages.dev](https://nightlance.pages.dev) · [Plugin Hub (`#plugins`)](https://nightlance.pages.dev/#plugins)
 - **Official Page & Support:** [Nightlance Official (Facebook)](https://www.facebook.com/NightlanceOfficial)
 - **Companion Desktop Apps:** [Noah Ark Code Studio](https://github.com/Nightlance-Official/noah-ark-code-studio) · [Ark Image Gen](https://github.com/Nightlance-Official/ark-image-gen) · [Nightlance Downloader Pro](https://github.com/Nightlance-Official/nightlance-downloader)
