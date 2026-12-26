@@ -46,7 +46,7 @@ Run **Local AI (Ollama / LM Studio / llama.cpp)** completely offline, or connect
 - Built-in checksum/format detection for **Thai & international formats**: Thai 13-digit National ID, US SSN, IBAN account numbers, Thai (`0x` / `+66`) and international phone numbers, email addresses, 15–16 digit credit cards (Visa / Mastercard / Amex), and common API keys/tokens (including AWS).
 
 ### 3. Desktop Productivity, Quick Overlay & Multi-Room UX
-- **Quick Overlay & Screen Snip :** Summon a compact floating chat overlay or snip a screen region directly into your conversation without switching windows.
+- **Quick Overlay & Screen Snip:** Summon a compact floating chat overlay or snip a screen region directly into your conversation without switching windows.
 - **Concurrent Multi-Room Chat:** Run multiple Local and Cloud conversations simultaneously without blocking the UI, complete with branching conversation history (edit earlier prompts without losing previous branches) and `.md` / `.txt` export.
 - **Real-Time Hardware Monitor & System Tray:** Live RAM / GPU VRAM readout in the sidebar, one-click local model unload, optional minimize-to-tray, 2-tone completion sound alerts, and Windows taskbar flash.
 - **Live Bilingual UI (`English | ไทย`):** Switch interface language instantly in Settings without restarting.
@@ -68,7 +68,7 @@ All tool categories are opt-in and toggled independently per chat room:
 
 ### 6. Companion Apps & External `.zip` Plugin Ecosystem
 - **1-Click IDE Handoff:** Pairs automatically with [Noah Ark Code Studio](https://github.com/Nightlance-Official/noah-ark-code-studio) to transfer workspace folder, active model, and conversation context in one click.
-- **External `.zip` Plugin Manager:** Install `.zip` plugins with Zip-Slip protection, SHA-256 tamper verification, isolated subprocess execution, inline chat image preview, one-click `--install-plugin` registration for companion apps, and **Live Banner & Timed Reminders** (`HH:MM` alerts with zero background RAM usage when closed).
+- **External `.zip` Plugin Manager:** Install `.zip` plugins with Zip-Slip protection, SHA-256 tamper verification, isolated subprocess execution, inline chat image preview, and **Live Banner & Timed Reminders** (`HH:MM` alerts with zero background RAM usage when closed).
 - **Official Add-ons & Bridges:** Browse free standalone plugins (`Ark Daily Toolkit`, `Ark YouTube Transcript`) and companion app bridges (`Ark Image Gen`, `Nightlance Downloader Pro`) at the [Nightlance Plugin Hub](https://nightlance.pages.dev/#plugins) or [noah-ark-plugins](https://github.com/Nightlance-Official/noah-ark-plugins).
 
 ---
